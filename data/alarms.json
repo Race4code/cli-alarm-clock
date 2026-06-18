@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "time": "10:21",
+        "enabled": true,
+        "snoozed_until": null,
+        "last_trigger_date": "2026-06-18"
+    },
+    {
+        "id": 2,
+        "time": "10:5",
+        "enabled": true,
+        "snoozed_until": null,
+        "last_trigger_date": null
+    },
+    {
+        "id": 3,
+        "time": "10:30",
+        "enabled": true,
+        "snoozed_until": null,
+        "last_trigger_date": "2026-06-18"
+    },
+    {
+        "id": 4,
+        "time": "10:33",
+        "enabled": true,
+        "snoozed_until": null,
+        "last_trigger_date": "2026-06-18"
+    },
+    {
+        "id": 5,
+        "time": "10:33",
+        "enabled": true,
+        "snoozed_until": null,
+        "last_trigger_date": "2026-06-18"
+    }
+]
